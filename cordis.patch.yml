@@ -1,0 +1,8 @@
+# @local/dsh-passwords — persistent DSH bundle row.
+# The vault is provisioned and unlocked automatically. Its random wrapping key
+# lives in the host credential store, never in this configuration file.
+
+- insert:
+    - id: passwords
+      name: "@local/dsh-passwords"
+      config: {}

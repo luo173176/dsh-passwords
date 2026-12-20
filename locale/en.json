@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Passwords",
+    "description": "An encrypted local password and API-key vault that opens automatically. Add a website, name, account and password in four rows, reveal or copy values in the panel, and inject secrets into assistant commands as $DSH_* variables."
+  }
+}
